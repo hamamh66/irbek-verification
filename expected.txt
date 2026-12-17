@@ -1,0 +1,10 @@
+delta_0 = 0, w_1 = 1 , beta = 1
+Squared error: 1 -> 2
+Conditional RHS minus squared error = -alpha (also at alpha = rho).
+First column vector (1, 1, 0) errors for starts U,V: 2 1/2 uniform mean: 5/4
+First column vector (1, 1, 1) errors for starts U,V: 13/9 5/9 uniform mean: 1
+2 blocks, 80 conditional tests passed. mu = 0.2928932188
+1 blocks, 40 conditional tests passed. mu = 1.3333333333
+2 blocks, 80 conditional tests passed. mu = 1.0
+4 blocks, 160 conditional tests passed. mu = 0.9264006197
+3 blocks, 120 conditional tests passed. mu = 0.2208650315

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the verification code."
+title: "IRBEK verification: exact counterexample and two-step convergence checks"
+type: software
+authors:
+  - family-names: Hamam
+    given-names: Habib
+    orcid: "https://orcid.org/0000-0002-5320-1012"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/hamamh66/irbek-verification"
