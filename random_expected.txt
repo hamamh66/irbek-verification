@@ -1,0 +1,4 @@
+size        runs_with_increase  median_min_delta  smallest_delta  mu_median  1-mu/5  observed_two_step  steps
+200x50,k=4,q=5   7/50  1.7e-01  5.2e-04  0.099  0.980  0.569  98
+500x100,k=8,q=10  26/50  1.8e-02  1.9e-07  0.084  0.983  0.700  156
+1000x200,k=10,q=10  16/50  1.6e-02  3.9e-06  0.070  0.986  0.710  162
